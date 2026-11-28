@@ -219,3 +219,6 @@ __marimo__/
 
 # Personal Data
 History.json
+
+# macOS
+.DS_Store
